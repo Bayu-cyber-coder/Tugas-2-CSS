@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Diri - I Kadek Bayu Mahardika Suputra</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <div class="header-glass">
+        <img src="profile.jpg" alt="Foto Profil" class="profile-pic">
+        <h1>I Kadek Bayu Mahardika Suputra</h1>
+        <p>Mahasiswa Teknologi Informasi | Universitas Udayana</p>
+      </div>
+      <nav class="nav-links">
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#organisasi">Organisasi</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li><a href="#pendidikan">Riwayat Pendidikan</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+        <li><a href="#organisasi">Pengalaman Organisasi</a></li>
+        <li><a href="#kontak">Kontak Saya</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <section id="pendidikan" class="card">
+        <h2>Riwayat Pendidikan</h2>
+        <ul class="timeline">
+          <li><strong>TK Saraswati 4 Denpasar</strong> — 2010–2012</li>
+          <li><strong>SD Saraswati 6 Denpasar</strong> — 2012–2018</li>
+          <li><strong>SMP Negeri 1 Denpasar</strong> — 2018–2021</li>
+          <li><strong>SMA Negeri 7 Denpasar</strong> — 2021–2024</li>
+          <li><strong>Universitas Udayana</strong> — 2024–Sekarang</li>
+        </ul>
+      </section>
+
+      <section id="hobi" class="card">
+        <h2>Hobi</h2>
+        <div class="hobi-container">
+          <div class="hobi-card">
+            <img src="hobi-gambel.jpg" alt="Megambel">
+            <h3>Megambel</h3>
+          </div>
+          <div class="hobi-card">
+            <img src="hobi-game.jpg" alt="Main Game">
+            <h3>Main Game</h3>
+          </div>
+          <div class="hobi-card">
+            <img src="hobi-film.jpg" alt="Nonton Film">
+            <h3>Nonton Film</h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="organisasi" class="card">
+        <h2>Pengalaman Organisasi</h2>
+        <table>
+          <tr>
+            <th>Nama Organisasi</th>
+            <th>Jabatan</th>
+            <th>Tahun</th>
+          </tr>
+          <tr>
+            <td>ST Yowana Eka Santi</td>
+            <td>Anggota</td>
+            <td>2024 - Sekarang</td>
+          </tr>
+          <tr>
+            <td>Kelompok Studi Parasugeni</td>
+            <td>Fungsionaris Divisi Tabuh</td>
+            <td>2024 - Sekarang</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="kontak" class="card">
+        <h2>Kontak Saya</h2>
+        <form>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="5" required></textarea>
+
+          <button type="submit">Kirim Pesan</button>
+        </form>
+
+        <div class="socials">
+          <a href="https://instagram.com/ikbms_1346" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="https://wa.me/62881037557496" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2025 I Kadek Bayu Mahardika Suputra.</p>
+    </footer>
+  </div>
+
+</body>
+</html>

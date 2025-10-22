@@ -1,0 +1,271 @@
+/* === Tema Futuristik & Gradient === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0a001a, #1b0044, #2b0069);
+  color: #e5e5ff;
+  margin: 0;
+}
+
+/* === Layout Grid === */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 250px 1fr;
+  min-height: 100vh;
+}
+
+/* === Header === */
+header {
+  grid-area: header;
+  background: radial-gradient(circle at top left, #5d00ff, #190063);
+  text-align: center;
+  padding: 60px 20px 30px;
+  color: white;
+  box-shadow: 0 0 25px rgba(145, 72, 255, 0.5);
+}
+
+.header-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  padding: 30px;
+  display: inline-block;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #00ffff;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.nav-links {
+  margin-top: 25px;
+}
+
+.nav-links a {
+  color: #00ffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff00ff;
+}
+
+/* === Sidebar === */
+.sidebar {
+  grid-area: sidebar;
+  background: rgba(255, 255, 255, 0.03);
+  border-right: 2px solid rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.sidebar h2 {
+  color: #00ffff;
+  border-bottom: 2px solid #ff00ff;
+  padding-bottom: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar ul li a {
+  color: #e5e5ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: #00ffff;
+}
+
+/* === Main === */
+main {
+  grid-area: main;
+  padding: 30px;
+}
+
+/* === Card === */
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+  border-left: 4px solid #00ffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+.card h2 {
+  color: #00ffff;
+  border-bottom: 2px solid #ff00ff;
+  padding-bottom: 8px;
+}
+
+/* === Timeline Pendidikan === */
+.timeline li {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* === Hobi (Flexbox) === */
+.hobi-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* Kartu Hobi + Efek Pop-Up Halus */
+.hobi-card {
+  flex: 1 1 30%;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(145, 72, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  transform-origin: center;
+  overflow: hidden;
+}
+
+.hobi-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Efek pada gambar di dalam kartu */
+.hobi-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hobi-card:hover img {
+  transform: scale(1.03);
+}
+
+.hobi-card h3 {
+  padding: 10px;
+  font-weight: 600;
+  color: #00ffff;
+}
+
+/* === Tabel Organisasi === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  color: white;
+}
+
+th {
+  background: rgba(0, 255, 255, 0.3);
+  color: #fff;
+  padding: 10px;
+}
+
+td {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* === Form === */
+form {
+  margin-top: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+button {
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  border: none;
+  padding: 10px 20px;
+  color: #1b0044;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* === Sosial Media === */
+.socials {
+  margin-top: 15px;
+}
+
+.socials a {
+  color: #00ffff;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.socials a:hover {
+  color: #ff00ff;
+}
+
+/* === Footer === */
+footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #00ffff;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* === Responsif === */
+@media (max-width: 800px) {
+  .container {
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+
+  .hobi-container {
+    flex-direction: column;
+  }
+}
